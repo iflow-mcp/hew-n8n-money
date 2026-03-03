@@ -1,5 +1,5 @@
 {
-  "name": "n8n-video-compilation",
+  "name": "@iflow-mcp/hew-n8n-money",
   "version": "1.0.0",
   "description": "AI-powered video compilation workflows with n8n and MCP integration",
   "main": "scripts/mcp-server.js",
@@ -48,6 +48,6 @@
     "nodemon": "^3.1.10"
   },
   "bin": {
-    "video-compilation-mcp": "./scripts/mcp-server.js"
+    "iflow-mcp_hew-n8n-money": "./scripts/mcp-server.js"
   }
 }
